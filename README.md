@@ -74,7 +74,8 @@ The importance of edge detection lies in its ability to extract meaningful infor
 ### Clone Repository:
 
 ```bash
-git clone https://github.com/Muhannad159/Fourier-Transform-Mixer
+git clone https://github.com/AliBadran716/Fourier-Transform-Mixer
+cd Fourier-Transform-Mixer
 ```
 
 ### Install Dependencies:
@@ -88,6 +89,8 @@ pip install -r requirements.txt
 ```bash
 python main.py
 ```
+
+Sample images to try (`lion.jpeg`, `tiger.jpeg`, `cat.jpeg`, `Lenna_(test_image).png` and others) are in the repository root.
 
 ## Contributors <a name = "Contributors"></a>
 
